@@ -6,6 +6,95 @@ Example
 --header 'Content-Type: application/json' \
 --data-raw '{"naturezaID":null,"distritoID":19,"pageSize":20,"pageIndex":2,"dataOcorrencia":"/Date(1583352290828+0000)/","dataFechoOperacional":"/Date(1583352290828+0000)/"}'`
 
+- Expected Response:
+`{
+                        "Concelho": {
+                            "Active": true,
+                            "CreatedBy": null,
+                            "CreatedWhen": "/Date(-62135596800000+0000)/",
+                            "DICO": "1805",
+                            "Distrito": null,
+                            "DistritoID": 19,
+                            "ID": 133,
+                            "ModifiedBy": null,
+                            "ModifiedWhen": "/Date(-62135596800000+0000)/",
+                            "Name": "LAMEGO",
+                            "NumMeiosAereos": 0,
+                            "NumMeiosTerrestres": 0,
+                            "NumOccorencias": 0,
+                            "NumOperacionais": 0
+                        },
+                        "DataFechoOperacional": "/Date(1583352600000+0000)/",
+                        "DataOcorrencia": "/Date(1583343900000+0000)/",
+                        "Distrito": {
+                            "Active": true,
+                            "CreatedBy": null,
+                            "CreatedWhen": "/Date(-62135596800000+0000)/",
+                            "DI": "18",
+                            "Estado": 0,
+                            "ID": 19,
+                            "ModifiedBy": null,
+                            "ModifiedWhen": "/Date(-62135596800000+0000)/",
+                            "Name": "VISEU",
+                            "NumMeiosAereos": 0,
+                            "NumMeiosTerrestres": 0,
+                            "NumOccorencias": 0,
+                            "NumOperacionais": 0
+                        },
+                        "EstadoOcorrencia": {
+                            "Active": true,
+                            "CreatedBy": null,
+                            "CreatedWhen": "/Date(-62135596800000+0000)/",
+                            "ID": 10,
+                            "ModifiedBy": null,
+                            "ModifiedWhen": "/Date(-62135596800000+0000)/",
+                            "Name": "Encerrada"
+                        },
+                        "EstadoOcorrenciaID": 10,
+                        "Freguesia": {
+                            "Active": true,
+                            "Concelho": null,
+                            "ConcelhoID": 133,
+                            "CreatedBy": null,
+                            "CreatedWhen": "/Date(-62135596800000+0000)/",
+                            "DICOFRE": "180525",
+                            "ID": 2473,
+                            "ModifiedBy": null,
+                            "ModifiedWhen": "/Date(-62135596800000+0000)/",
+                            "Name": "Lamego (Almacave e Sé)",
+                            "NumMeiosAereos": 0,
+                            "NumMeiosTerrestres": 0,
+                            "NumOccorencias": 0,
+                            "NumOperacionais": 0
+                        },
+                        "ID": 4666328,
+                        "Latitude": 41.0987798511554,
+                        "Localidade": "LAMEGO",
+                        "Longitude": -7.80817177795517,
+                        "Natureza": {
+                            "Active": true,
+                            "Codigo": "4105",
+                            "CreatedBy": null,
+                            "CreatedWhen": "/Date(-62135596800000+0000)/",
+                            "EspecieAbreviatura": "Assistência em Saúde",
+                            "EspecieCodigo": 1,
+                            "EspecieID": 146,
+                            "FamiliaAbreviatura": "Protecção e Assistência a Pessoas e Bens",
+                            "FamiliaCodigo": 4,
+                            "FamiliaID": 135,
+                            "ID": 236,
+                            "ModifiedBy": null,
+                            "ModifiedWhen": "/Date(-62135596800000+0000)/",
+                            "NaturezaAbreviatura": "Trauma",
+                            "Nome": "Protecção e Assistência a Pessoas e Bens / Assistência em Saúde / Trauma"
+                        },
+                        "Numero": "2020180012647",
+                        "NumeroMeiosAereosEnvolvidos": 0,
+                        "NumeroMeiosTerrestresEnvolvidos": 1,
+                        "NumeroOperacionaisAereosEnvolvidos": 0,
+                        "NumeroOperacionaisTerrestresEnvolvidos": 2
+                    },`
+
 
 # Explaining Data Parameters
 
